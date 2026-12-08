@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>Dark Action Bar UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>DARK ACTION BAR<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="demo-section">
+    <h2>BASIC ACTION BAR</h2>
+    <div class="action-bar basic-action-bar" aria-label="Basic action bar">
+      <div class="reaction-group">
+        <button class="action-btn basic-like-btn" id="basicLike" type="button" aria-pressed="false" aria-label="Like">
+          <svg viewBox="0 0 24 24"><path d="M7 10v10H3V10h4Zm0 0 4-7c2.5 0 3 2 2 4l-1 3h6a2 2 0 0 1 2 2l-1 6a2 2 0 0 1-2 2H7"/></svg><span id="basicLikeCount">20K</span>
+        </button>
+        <span class="action-divider"></span>
+        <button class="action-btn" id="basicDislike" type="button" aria-pressed="false" aria-label="Dislike">
+          <svg viewBox="0 0 24 24"><path d="M7 14V4H3v10h4Zm0 0 4 7c2.5 0 3-2 2-4l-1-3h6a2 2 0 0 0 2-2l-1-6a2 2 0 0 0-2-2H7"/></svg>
+        </button>
+      </div>
+      <div class="action-actions">
+        <button class="action-btn" data-action="share" type="button" aria-label="Share">
+          <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2M8.7 13.4l6.6 4.2"/></svg>
+        </button>
+        <button class="action-btn" data-action="sparkle" type="button" aria-label="Create highlights">
+          <svg viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM19 14l1.1 3.1L23 18l-2.9 1-1.1 3-1-3-3-1 3-1 1-3ZM5 2l.8 2.2L8 5l-2.2.8L5 8l-.8-2.2L2 5l2.2-.8L5 2Z"/></svg>
+        </button>
+        <button class="action-btn" data-action="download" type="button" aria-label="Download">
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>
+        </button>
+        <button class="action-btn more-button" data-action="more" type="button" aria-label="More options" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+        </button>
+      </div>
+      <div class="more-menu" hidden><button type="button" data-more="save">Save to collection</button><button type="button" data-more="report">Report</button></div>
+    </div>
+  </section>
+
+  <section class="demo-section premium-section">
+    <h2>PREMIUM ACTION BAR</h2>
+    <div class="action-bar premium-action-bar" aria-label="Premium action bar">
+      <div class="reaction-group">
+        <button class="action-btn premium-like-btn" id="premiumLike" type="button" aria-pressed="false" aria-label="Like">
+          <svg viewBox="0 0 24 24"><path d="M7 10v10H3V10h4Zm0 0 4-7c2.5 0 3 2 2 4l-1 3h6a2 2 0 0 1 2 2l-1 6a2 2 0 0 1-2 2H7"/></svg><span id="premiumLikeCount">20K</span>
+        </button>
+        <button class="action-btn premium-dislike-btn" id="premiumDislike" type="button" aria-pressed="false" aria-label="Dislike">
+          <svg viewBox="0 0 24 24"><path d="M7 14V4H3v10h4Zm0 0 4 7c2.5 0 3-2 2-4l-1-3h6a2 2 0 0 0 2-2l-1-6a2 2 0 0 0-2-2H7"/></svg>
+        </button>
+      </div>
+      <div class="action-actions">
+        <button class="action-btn" data-action="share" type="button" aria-label="Share">
+          <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2M8.7 13.4l6.6 4.2"/></svg>
+        </button>
+        <button class="action-btn" data-action="sparkle" type="button" aria-label="Create highlights">
+          <svg viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM19 14l1.1 3.1L23 18l-2.9 1-1.1 3-1-3-3-1 3-1 1-3ZM5 2l.8 2.2L8 5l-2.2.8L5 8l-.8-2.2L2 5l2.2-.8L5 2Z"/></svg>
+        </button>
+        <button class="action-btn" data-action="download" type="button" aria-label="Download">
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>
+        </button>
+        <button class="action-btn more-button" data-action="more" type="button" aria-label="More options" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+        </button>
+      </div>
+      <div class="more-menu" hidden><button type="button" data-more="save">Save to collection</button><button type="button" data-more="report">Report</button></div>
+    </div>
+  </section>
+
+  <div class="follow-copy">FOLLOW FOR MORE UI INSPIRATION</div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer>DARK ACTION BAR · BASIC VS PREMIUM</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
